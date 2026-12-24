@@ -7,6 +7,14 @@ Open courses, textbooks and practice platforms.
 
 ## 网站 · Websites
 
+### 课程与阅读 · Courses and reading
+
+| 网站 · Website | 免费资源与使用条件 · Free resources and usage notes |
+| --- | --- |
+| [MIT OpenCourseWare](https://ocw.mit.edu) | 免费阅读课程讲义、习题和教学资料。留意第三方材料的单独标注。<br>Read course notes, assignments and teaching materials for free. Check individual credits for third-party content. |
+| [OpenStax](https://openstax.org/subjects) | 在线阅读免费教材，按书名查看版本与许可。<br>Read textbooks online for free and check the edition and license for each title. |
+| [Project Gutenberg](https://www.gutenberg.org) | 免费下载经典电子书。面向中国发行时需核查当地版权和项目商标条款。<br>Download classic ebooks. Check local copyright when distributing outside the US, as well as the project's trademark terms. [官方说明 · Official details](https://www.gutenberg.org/policy/permission.html) |
+
 <!-- 从下方复制模板，每个网站一个条目，按名称排序。
 Copy the template below for each website and sort entries by name.
 

@@ -14,6 +14,32 @@ Browse websites by what you want to do. Each entry describes what you can access
 | [研究与数据 · Research and Data](resources/research-data/README.md) | 开放论文、数据集和研究工具 · Open papers, datasets and research tools |
 | [效率与协作 · Productivity](resources/productivity/README.md) | 写作、规划、文件处理和协作工具 · Writing, planning, file management and collaboration tools |
 
+## 访问量记录 · Traffic snapshot
+
+以下为导入清单转述的 Semrush 2026 年 11 月全球访问次数估算，未经独立核实。单位为百万次，统计指标为访问次数。独立访客和下载量另计。<br>
+The imported list attributes these November 2026 global visit estimates to Semrush. Figures are in millions of visits and have not been independently verified. Unique visitors and downloads are separate metrics.
+
+| 网站 · Website | 百万次访问 · Visits (millions) |
+| --- | ---: |
+| GitHub | 1070 |
+| Canva | 788 |
+| Internet Archive | 174 |
+| Wikimedia* | 75.80 |
+| Pixabay | 73.78 |
+| Pexels | 52.65 |
+| Unsplash | 32.04 |
+| DaFont | 29.71 |
+| Flaticon | 17.51 |
+| Kaggle | 15.11 |
+| Thingiverse | 14.72 |
+| Project Gutenberg | 12.50 |
+| Slidesgo | 9.01 |
+| Freepik | 7.80 |
+| The Met | 4.63 |
+
+\* Wikimedia 的估算覆盖主域名，Commons 的独立访问量未知。其余收录网站无同期估算。<br>
+\* The Wikimedia estimate covers the parent domain. A Commons-only figure and comparable figures for the remaining sites were not supplied.
+
 ## 收录标准 · Selection criteria
 
 - **免费范围 · Free access** — 核心资源须有持续可用的免费部分。注明注册、下载或用量限制，仅提供限时试用的网站不予收录。  

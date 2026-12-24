@@ -7,6 +7,13 @@ Technical documentation, developer tools and code resources.
 
 ## 网站 · Websites
 
+### 代码与模型 · Code and models
+
+| 网站 · Website | 免费资源与使用条件 · Free resources and usage notes |
+| --- | --- |
+| [GitHub](https://github.com) | 查找公开的软件、教程与知识库。复制代码前查看仓库的 LICENSE。<br>Explore public software, tutorials and knowledge bases. Check the repository license before copying code. |
+| [Hugging Face](https://huggingface.co/models) | 查找公开模型。模型卡列出使用条件，部分权重需申请访问。<br>Browse public models. Check the model card for license terms and gated access. |
+
 <!-- 从下方复制模板，每个网站一个条目，按名称排序。
 Copy the template below for each website and sort entries by name.
 
